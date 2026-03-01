@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Edit Category</title>
+</head>
+
+<body style="margin:0; font-family: Arial, sans-serif; background:#f4f6f9;">
+
+    <div style="
+        width: 50%;
+        margin: 80px auto;
+        background: white;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        text-align:center;
+    ">
+
+        <h2 style="margin-bottom:30px; color:#333;">Edit Category</h2>
+
+        <form action="/categories/update/<%= category.id %>" method="POST">
+
+            <input type="text" name="name" value="<%= category.name %>" required style="
+                    padding:10px;
+                    width:60%;
+                    border:1px solid #ccc;
+                    border-radius:6px;
+                    outline:none;
+                " />
+
+            <br><br>
+
+            <button type="submit" style="
+                    padding:10px 20px;
+                    background:#4CAF50;
+                    color:white;
+                    border:none;
+                    border-radius:6px;
+                    cursor:pointer;
+                ">
+                Update
+            </button>
+
+        </form>
+
+        <br>
+
+        <a href="/categories" style="
+                text-decoration:none;
+                padding:8px 16px;
+                background:#2196F3;
+                color:white;
+                border-radius:6px;
+            ">
+            Back
+        </a>
+    </div>
+
+</body>
+
+</html>

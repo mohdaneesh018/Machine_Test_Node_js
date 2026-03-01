@@ -1,0 +1,30 @@
+{
+  "name": "machine_test_node_js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohdaneesh018/Machine_Test_Node_js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/mohdaneesh018/Machine_Test_Node_js/issues"
+  },
+  "homepage": "https://github.com/mohdaneesh018/Machine_Test_Node_js#readme",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "dotenv": "^17.3.1",
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "method-override": "^3.0.0",
+    "mysql2": "^3.18.2",
+    "nodemon": "^3.1.14"
+  }
+}
